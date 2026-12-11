@@ -72,7 +72,7 @@ export default async function VdsPage() {
             ¡Te damos la bienvenida a la comunidad beloquer! 🎉
           </h1>
           <p className="mt-4 text-lg leading-snug text-beloq-dark">
-            Gracias por pasarte por nuestro stand del VDS 💛 Con beloq tu bici o tu patinete se
+            Gracias por pasarte por nuestro stand del VDS 💛 Con beloq® tu bici o tu patinete se
             quedan anclados y custodiados en la calle, y los abres con tu huella desde el móvil 🔒
           </p>
         </div>

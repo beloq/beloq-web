@@ -45,7 +45,7 @@ export default async function InfoPage() {
       <section className="bg-beloq-yellow pt-20 pb-8 sm:pt-28 sm:pb-12">
         <div className="mx-auto max-w-3xl px-4">
           <h1 className="text-4xl font-bold text-beloq-dark sm:text-5xl">
-            beloq info
+            beloq® info
           </h1>
           <p className="mt-3 text-lg leading-snug text-beloq-dark">
             Todo lo que necesitas delante de un beloq: la app, cómo se aparca,

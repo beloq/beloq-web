@@ -24,7 +24,7 @@ export default function ContactoPage() {
             Hablemos
           </h1>
           <p className="mt-4 text-gray-500 text-lg max-w-xl mx-auto">
-            ¿Quieres instalar Beloq en tu ciudad, campus o empresa? ¿Tienes
+            ¿Quieres instalar Beloq® en tu ciudad, campus o empresa? ¿Tienes
             dudas como usuario? Escríbenos y te respondemos en menos de 48
             horas.
           </p>

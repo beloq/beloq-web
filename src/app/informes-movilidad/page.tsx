@@ -633,7 +633,7 @@ export default function InformesMovilidadPage() {
       <Seccion
         id="estaciones-beloq"
         fondo="gris"
-        titulo="Aparcamiento seguro beloq: datos de uso para evaluar actuaciones"
+        titulo="Aparcamiento seguro beloq®: datos de uso para evaluar actuaciones"
         intro={
           <>
             <p>

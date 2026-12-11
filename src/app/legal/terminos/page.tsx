@@ -14,7 +14,7 @@ export default function TerminosCondiciones() {
   return (
     <LegalPage title="Términos y Condiciones de Uso" version="1.5" date="17 de noviembre de 2026">
       <h2>1. Aceptación de los Términos</h2>
-      <p>Estos Términos y Condiciones (en adelante, &quot;Términos&quot;) regulan el uso de la aplicación móvil beloq (disponible en iOS y Android), de la web beloq.es y de los módulos de aparcamiento beloq (en adelante, conjuntamente, &quot;el Servicio&quot;).</p>
+      <p>Estos Términos y Condiciones (en adelante, &quot;Términos&quot;) regulan el uso de la aplicación móvil beloq® (disponible en iOS y Android), de la web beloq.es y de los módulos de aparcamiento beloq (en adelante, conjuntamente, &quot;el Servicio&quot;).</p>
       <p>Al registrarte, acceder o utilizar el Servicio, aceptas estos Términos en su totalidad. Si no estás de acuerdo, no podrás utilizar beloq.</p>
       <p>El Servicio es titularidad de <strong>Beloq Movilidad S.L.</strong> (en adelante, &quot;beloq&quot;), con CIF B24990814, D-U-N-S 473117119, domicilio social en Calle Joan Verdeguer 116, 4 — 46024 València (España), e inscrita en el Registro Mercantil de Valencia, hoja registral V-231009, inscripción 1.ª, de fecha 26 de diciembre de 2025. Folio electrónico (IRUS): 1000463742257. BORME: BORME-A-2026-2-46. Sociedad constituida mediante escritura otorgada el 4 de diciembre de 2025 ante el notario de Valencia D. Jorge Barberá Pichó, protocolo número 6145.</p>
       <h2>2. Descripción del Servicio</h2>

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function BorrarCuenta() {
   return (
-    <LegalPage title="Borrar tu cuenta de beloq" date="11 de octubre de 2026">
+    <LegalPage title="Borrar tu cuenta de beloq®" date="11 de octubre de 2026">
       <p>
         Esta página es de la app <strong>beloq</strong>, de Beloq Movilidad SL.
       </p>

@@ -56,7 +56,7 @@ export default function PanelFeria() {
       <PartyPopper aria-hidden className="h-11 w-11" strokeWidth={2} />
       <p className="mt-4 text-xs font-bold tracking-[0.18em] uppercase">Ya disponible</p>
       <h2 className="mt-1 text-[32px] leading-[1.1] font-bold">
-        ¡beloq ya está en Google Play y App Store!
+        ¡beloq® ya está en Google Play y App Store!
       </h2>
       <p className="mt-3 text-[17px] leading-snug">
         Descárgala, canjea tu código y hazte beloquer.

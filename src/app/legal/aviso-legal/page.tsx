@@ -29,6 +29,7 @@ export default function AvisoLegal() {
       <p>Beloq Movilidad SL es una empresa dedicada al diseño, fabricación y operación de un sistema de estacionamiento inteligente para bicicletas y vehículos de movilidad personal (VMP), como patinetes eléctricos. El sistema consiste en módulos electromecánicos IoT gestionados mediante una aplicación móvil, destinados a operadores e instituciones (universidades, ayuntamientos, empresas) que ofrecen el servicio de aparcamiento seguro a usuarios finales.</p>
 
       <h2>3. Marca registrada</h2>
+      <p>beloq® es una marca registrada en España de BELOQ MOVILIDAD, S.L.</p>
       <p><strong>beloq®</strong> es marca registrada de Beloq Movilidad SL, con expediente OEPM número M4364283 (marca figurativa; publicación en el BOPI el 29 de abril de 2026), registrada en las clases 06 (soportes metálicos e instalaciones para aparcar bicicletas y VMP) y 09 (aplicaciones móviles y software descargable).</p>
 
       <h2>4. Propiedad intelectual e industrial</h2>

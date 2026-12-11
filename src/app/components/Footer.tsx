@@ -117,6 +117,9 @@ export default function Footer() {
             © {new Date().getFullYear()} BELOQ MOVILIDAD SL — Movilidad urbana
             segura e inteligente
           </p>
+          <p className="mt-2 text-sm text-gray-500">
+            beloq® es una marca registrada en España de BELOQ MOVILIDAD, S.L.
+          </p>
         </div>
       </div>
     </footer>

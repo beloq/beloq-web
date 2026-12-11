@@ -11,7 +11,7 @@ export const metadata = {
 
 export default function CondicionesProgramaPuntos() {
   return (
-    <LegalPage title="Condiciones del programa de puntos beloq" version="1.0" date="25 de noviembre de 2026">
+    <LegalPage title="Condiciones del programa de puntos beloq®" version="1.0" date="25 de noviembre de 2026">
       <h2>1. Qué es el programa de puntos beloq</h2>
       <p>El programa de puntos beloq (en adelante, «el programa») recompensa a los usuarios de beloq, los beloquers, por desplazarse en bicicleta o en patinete. Registras tus viajes con la app (al principio pulsando «Empezar viaje» y «Parar»; más adelante, si quieres, de forma automática), beloq los comprueba con reglas publicadas y, si el viaje es válido, te suma <strong>puntos beloq</strong> que puedes canjear por las recompensas de tu programa. La recompensa es por pedalear o patinar; los datos que hacen falta para comprobarlo son la consecuencia, no el precio.</p>
       <p>Lo organiza <strong>Beloq Movilidad S.L.</strong> (en adelante, «beloq»), con CIF B24990814, D-U-N-S 473117119, domicilio social en Calle Joan Verdeguer 116, 4, 46024 València (España), inscrita en el Registro Mercantil de Valencia, hoja registral V-231009, inscripción 1.ª, de fecha 26 de diciembre de 2025. Contacto: <a href="mailto:info@beloq.es">info@beloq.es</a>. Protección de datos: <a href="mailto:dpo@beloq.es">dpo@beloq.es</a>.</p>

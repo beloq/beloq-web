@@ -40,7 +40,7 @@ export default function AboutSection() {
             transition={{ duration: 0.7 }}
           >
             <span className="text-sm font-bold text-beloq-yellow-dark uppercase tracking-wider">
-              ¿Qué es beloq?
+              ¿Qué es beloq®?
             </span>
             <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold text-beloq-dark leading-tight">
               Más que un candado.{" "}
