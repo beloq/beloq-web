@@ -2,7 +2,7 @@ import LegalPage from "../../components/LegalPage";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Aviso Legal - Beloq",
+  title: "Aviso legal · beloq",
   description: "Aviso legal de beloq.es — Beloq Movilidad SL.",
   alternates: { canonical: "https://www.beloq.es/legal/aviso-legal" },
 };

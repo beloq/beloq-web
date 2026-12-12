@@ -3,7 +3,7 @@ import Image from "next/image";
 import MarcaLogo from "../components/MarcaLogo";
 
 export const metadata = {
-  title: "Contacto - Beloq",
+  title: "Contacto: aparcamiento seguro para bicis y patinetes · beloq",
   description:
     "Contacta con Beloq. Solicita un presupuesto gratuito para estaciones de aparcamiento inteligente.",
   alternates: { canonical: "https://www.beloq.es/contacto" },

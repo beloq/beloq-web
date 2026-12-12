@@ -3,7 +3,7 @@ import PanelFeria, { ApoyosFeria, dataUri } from "../components/PanelFeria";
 import Pantalla3D from "../components/Pantalla3D";
 
 export const metadata: Metadata = {
-  title: "beloq en 3D",
+  title: "Estación beloq en 3D: aparcamiento seguro para bicis y patinetes",
   description:
     "El módulo y la estación beloq en 3D: gíralos, acércate y prueba a anclar una bici o un patinete.",
   alternates: { canonical: "https://www.beloq.es/3d" },
