@@ -12,7 +12,9 @@ export const contentType = "image/png";
 export default async function Image() {
   const raiz = process.cwd();
   const [logo, negrita, normal] = await Promise.all([
-    readFile(join(raiz, "public/images/logo-black.png")),
+    // Sobre fondo amarillo va esta versión: la forma de detrás de la «l» y la
+    // «o» es gris claro en vez de amarilla (Medios graficos/Logoiconwhite.png).
+    readFile(join(raiz, "public/images/logo-sobre-amarillo.png")),
     readFile(join(raiz, "public/fonts/Montserrat-Bold.ttf")),
     readFile(join(raiz, "public/fonts/Montserrat-Regular.ttf")),
   ]);
