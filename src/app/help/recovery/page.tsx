@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import MarcaLogo from "../../components/MarcaLogo";
 
 export const metadata: Metadata = {
   title: "beloq · recuperar mi sesión",
@@ -20,14 +21,16 @@ export default function RecoveryPage() {
   return (
     <div className="flex min-h-screen flex-col items-center bg-beloq-gray px-4 py-8">
       <Link href="/" className="mb-8 shrink-0">
-        <Image
-          src="/images/logo-black.png"
-          alt="beloq"
-          width={110}
-          height={36}
-          className="h-8 w-auto"
-          priority
-        />
+        <MarcaLogo>
+          <Image
+            src="/images/logo-black.png"
+            alt="beloq"
+            width={110}
+            height={36}
+            className="h-8 w-auto"
+            priority
+          />
+        </MarcaLogo>
       </Link>
 
       <div className="w-full max-w-md rounded-2xl bg-white p-6 shadow-sm sm:p-8">

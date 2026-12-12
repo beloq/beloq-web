@@ -1,5 +1,6 @@
 import ContactForm from "../components/ContactForm";
 import Image from "next/image";
+import MarcaLogo from "../components/MarcaLogo";
 
 export const metadata = {
   title: "Contacto - Beloq",
@@ -13,13 +14,15 @@ export default function ContactoPage() {
     <section className="pt-32 pb-20 bg-beloq-gray min-h-screen">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <Image
-            src="/images/logo-black.png"
-            alt="Beloq"
-            width={150}
-            height={50}
-            className="h-10 w-auto mx-auto mb-6"
-          />
+          <MarcaLogo className="mx-auto mb-6">
+            <Image
+              src="/images/logo-black.png"
+              alt="Beloq"
+              width={150}
+              height={50}
+              className="h-10 w-auto"
+            />
+          </MarcaLogo>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-beloq-dark">
             Hablemos
           </h1>

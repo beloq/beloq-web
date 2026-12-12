@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import MarcaLogo from "./MarcaLogo";
 
 interface LegalPageProps {
   title: string;
@@ -14,13 +15,15 @@ export default function LegalPage({ title, version, date, children }: LegalPageP
     <section className="pt-32 pb-20 bg-white min-h-screen">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <Link href="/" className="inline-block mb-8">
-          <Image
-            src="/images/logo-black.png"
-            alt="Beloq"
-            width={100}
-            height={33}
-            className="h-7 w-auto"
-          />
+          <MarcaLogo>
+            <Image
+              src="/images/logo-black.png"
+              alt="Beloq"
+              width={100}
+              height={33}
+              className="h-7 w-auto"
+            />
+          </MarcaLogo>
         </Link>
 
         <h1 className="text-3xl sm:text-4xl font-bold text-beloq-dark mb-2">

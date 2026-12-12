@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import MarcaLogo from "./MarcaLogo";
 
 const footerSections = [
   {
@@ -48,13 +49,15 @@ export default function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-5 gap-8">
           {/* Logo + tagline */}
           <div className="col-span-2 md:col-span-1">
-            <Image
-              src="/images/logo-white.png"
-              alt="beloq"
-              width={120}
-              height={40}
-              className="h-8 w-auto mb-4"
-            />
+            <MarcaLogo blanco className="mb-4">
+              <Image
+                src="/images/logo-white.png"
+                alt="beloq"
+                width={120}
+                height={40}
+                className="h-8 w-auto"
+              />
+            </MarcaLogo>
             <p className="text-sm text-gray-400 mt-2">
               Movilidad urbana segura e inteligente
             </p>

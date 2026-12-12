@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import MarcaLogo from "./MarcaLogo";
 
 const navLinks = [
   { href: "/#que-es-beloq", label: "Qué es beloq" },
@@ -38,14 +39,16 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         <Link href="/" className="flex-shrink-0">
-          <Image
-            src={solid ? "/images/logo-black.png" : "/images/logo-white.png"}
-            alt="beloq"
-            width={120}
-            height={40}
-            className="h-8 w-auto"
-            priority
-          />
+          <MarcaLogo blanco={!solid}>
+            <Image
+              src={solid ? "/images/logo-black.png" : "/images/logo-white.png"}
+              alt="beloq"
+              width={120}
+              height={40}
+              className="h-8 w-auto"
+              priority
+            />
+          </MarcaLogo>
         </Link>
 
         {/* Desktop nav (desde lg: con «Informes de movilidad» no cabe a 768 px) */}

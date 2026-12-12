@@ -3,6 +3,7 @@
 import { ArrowLeft } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import MarcaLogo from "./MarcaLogo";
 
 // beloq.es/3d: el visor de Claude Design (public/3d/visor/, preparado con
 // scripts/parchear-visor-3d.mjs) a pantalla entera, con solo lo esencial.
@@ -219,8 +220,10 @@ export default function Pantalla3D({
         <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between gap-3 pt-[max(12px,env(safe-area-inset-top))] pr-[max(12px,env(safe-area-inset-right))] pl-[max(12px,env(safe-area-inset-left))]">
           {feria ? (
             logoFeria ? (
-              // eslint-disable-next-line @next/next/no-img-element -- data URI incrustado, sin optimizar
-              <img src={logoFeria} alt="beloq" className="h-10 w-auto shrink-0" />
+              <MarcaLogo className="shrink-0">
+                {/* eslint-disable-next-line @next/next/no-img-element -- data URI incrustado, sin optimizar */}
+                <img src={logoFeria} alt="beloq" className="h-10 w-auto" />
+              </MarcaLogo>
             ) : (
               <span aria-hidden className="h-11 w-11 shrink-0" />
             )

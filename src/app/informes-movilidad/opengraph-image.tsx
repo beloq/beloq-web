@@ -33,9 +33,25 @@ export default async function Image() {
           fontFamily: "Montserrat",
         }}
       >
-        {/* 1935×911 px: a 64 px de alto ocupa unos 136 px de ancho. */}
-        {/* eslint-disable-next-line @next/next/no-img-element -- ImageResponse solo admite <img> */}
-        <img src={logoSrc} width={136} height={64} alt="" />
+        {/* 1935×911 px: a 64 px de alto ocupa unos 136 px de ancho. El «®» va
+            donde lo pone MarcaLogo en la web: arriba a la derecha de la «q». */}
+        <div style={{ display: "flex", position: "relative", width: 136, height: 64 }}>
+          {/* eslint-disable-next-line @next/next/no-img-element -- ImageResponse solo admite <img> */}
+          <img src={logoSrc} width={136} height={64} alt="" />
+          <div
+            style={{
+              position: "absolute",
+              left: 130,
+              top: 14,
+              fontSize: 16,
+              fontWeight: 700,
+              lineHeight: 1,
+              color: "#373736",
+            }}
+          >
+            ®
+          </div>
+        </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 92, fontWeight: 700, lineHeight: 1.05 }}>
             Informes de movilidad
