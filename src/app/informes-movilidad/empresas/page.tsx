@@ -129,7 +129,7 @@ export default function EmpresasPage() {
               trabajadoras.
             </p>
             <p>
-              El plazo general para disponer del plan vence el{" "}
+              El plazo general para disponer del plan venció el{" "}
               <strong className="text-beloq-dark">5 de diciembre de 2026</strong>, doce
               meses después de la entrada en vigor de la ley; debe comprobarse la
               normativa territorial aplicable. Lo que vence es la obligación de tener
@@ -326,7 +326,7 @@ export default function EmpresasPage() {
                 respuesta: (
                   <p>
                     Si alguno de tus centros de trabajo tiene más de 200 personas, o más
-                    de 100 por turno, sí: antes del 5 de diciembre de 2026 (Ley 9/2025,
+                    de 100 por turno, sí: debe tenerlo desde el 5 de diciembre de 2026 (Ley 9/2025,
                     art. 26, modificado por el RDL 7/2026). Se cuenta por centro, no por
                     empresa.{" "}
                     <Link

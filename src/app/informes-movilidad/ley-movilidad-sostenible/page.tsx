@@ -20,7 +20,8 @@ import {
 } from "../../lib/informes";
 
 export const metadata = metadatos({
-  titulo: "Ley de Movilidad Sostenible: PMST, PMUS, diagnóstico y seguimiento",
+  titulo: "Ley 9/2025 de Movilidad Sostenible: PMST, PMUS, diagnóstico y seguimiento · beloq",
+  absoluto: true,
   descripcion:
     "Guía informativa sobre la Ley 9/2025 de Movilidad Sostenible y el Real Decreto-ley 7/2026: diferencia entre PMST y PMUS, ámbito del centro de trabajo, componentes de un plan, papel del diagnóstico y del seguimiento y normativa valenciana. Revisada con el BOE.",
   ruta: `${BASE}/ley-movilidad-sostenible`,
@@ -235,7 +236,7 @@ export default function LeyMovilidadPage() {
           El plazo de los PMST era inicialmente de veinticuatro meses; el Real
           Decreto-ley 7/2026 lo redujo a doce <Art href={ART.rdl63}>art. 63 RDL 7/2026</Art>.
           La ley entró en vigor el 5 de diciembre de 2025, de modo que el plazo general
-          vence el 5 de diciembre de 2026. El PMST debe tener en cuenta, cuando exista,
+          venció el 5 de diciembre de 2026. El PMST debe tener en cuenta, cuando exista,
           el plan de movilidad de la entidad local donde está el centro{" "}
           <Art href={ART.a26}>art. 26.3</Art>.
         </p>

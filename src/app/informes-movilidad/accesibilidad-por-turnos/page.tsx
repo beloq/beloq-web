@@ -245,8 +245,9 @@ export default function AccesibilidadPorTurnosPage() {
             <p>
               La Ley 9/2025 obliga a los centros de trabajo con más de 200 personas
               trabajadoras o 100 por turno a disponer de un plan de movilidad sostenible
-              al trabajo antes del{" "}
-              <strong className="text-beloq-dark">5 de diciembre de 2026</strong>. Se
+              al trabajo. El plazo venció el{" "}
+              <strong className="text-beloq-dark">5 de diciembre de 2026</strong>: si tu
+              centro está obligado y aún no lo tiene, ya está fuera de plazo. Se
               cuenta por centro, no por empresa. Este análisis cubre la parte de
               diagnóstico de accesibilidad del plan; no equivale al plan completo. No
               tenerlo en plazo es una infracción leve, de 101 a 2.000 euros y solo si
@@ -332,7 +333,7 @@ export default function AccesibilidadPorTurnosPage() {
             beloq · València. Datos almacenados en España; procesamiento de IA dentro
             de la UE.
             <br />
-            Contenido revisado el <time dateTime="2026-11-06">2026-11-06</time>.
+            Contenido revisado el <time dateTime="2026-12-12">2026-12-12</time>.
           </p>
         </Contenedor>
       </section>
